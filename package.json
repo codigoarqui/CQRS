@@ -1,0 +1,21 @@
+{
+  "name": "video28_cqrs",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "seed": "ts-node src/scripts/seed.ts",
+    "analytics": "ts-node src/scripts/analytics.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "@types/sqlite3": "^3.1.11",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0",
+    "sqlite3": "^6.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
