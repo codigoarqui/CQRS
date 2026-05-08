@@ -14,13 +14,13 @@ npm install
 ## Cargar datos de prueba (SQLite)
 
 ```bash
-npx ts-node src/seed.ts
+npm run seed
 ```
 
 ## Ejecutar el servidor
 
 ```bash
-npx ts-node src/index.ts
+npm run start
 ```
 
 ## Probar con curl (con el servidor en ejecución)
